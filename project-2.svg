@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 350 350">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #fff;
+      }
+
+      .st1 {
+        fill: #60bb46;
+      }
+
+      .st2 {
+        fill: #49b3e6;
+      }
+
+      .st3 {
+        fill: #151d46;
+      }
+    </style>
+  </defs>
+  <ellipse class="st1" cx="125.57" cy="107.43" rx="79.2" ry="74.82"/>
+  <ellipse class="st1" cx="270.34" cy="288.51" rx="42.94" ry="40.57"/>
+  <ellipse class="st3" cx="245.54" cy="156.6" rx="87.15" ry="87.49"/>
+  <ellipse class="st2" cx="150.19" cy="218.16" rx="86.58" ry="88.9"/>
+  <circle class="st0" cx="169.73" cy="209.99" r="65.69"/>
+  <circle class="st0" cx="273.38" cy="116.55" r="65.69"/>
+  <circle class="st3" cx="279.02" cy="108.32" r="50.57"/>
+</svg>
